@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Duda Motos Elétrica — Motos e scooters elétricas no Turiaçu, Rio de Janeiro</title>
+<meta name="description" content="Scooters e motos elétricas no Turiaçu, RJ. Tank G26, X13 Plus, triciclo elétrico e mais. Pix, débito e crédito em até 21x. Chama no WhatsApp.">
+<meta property="og:title" content="Duda Motos Elétrica">
+<meta property="og:description" content="Motos e scooters elétricas no Turiaçu, RJ. Parcelamento em até 21x.">
+<meta property="og:image" content="og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--bg:#05070d;--bg2:#0a0f1c;--blue:#2f7bff;--blue2:#5ea0ff;--ink:#f2f6ff;--mut:#93a1bd;--card:#0d1526;--line:rgba(94,160,255,.16)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Segoe UI',system-ui,-apple-system,sans-serif;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);background:rgba(5,7,13,.72);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.4px}
+.brand img{width:38px;height:38px;border-radius:50%}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;padding:11px 20px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .25s,box-shadow .25s;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(47,123,255,.45)}
+.btn.ghost{background:transparent;border:1px solid var(--blue);color:var(--blue2)}
+.btn svg{width:18px;height:18px;fill:currentColor}
+/* HERO */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;padding:110px 20px 60px;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;animation:float 9s ease-in-out infinite}
+.orb.a{width:340px;height:340px;background:#123;left:-80px;top:12%;background:radial-gradient(circle,#1b4fd8,transparent 70%)}
+.orb.b{width:280px;height:280px;right:-60px;bottom:16%;background:radial-gradient(circle,#2f7bff,transparent 70%);animation-delay:-4s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-34px)}}
+.hero-logo{width:min(300px,62vw);border-radius:50%;box-shadow:0 0 90px rgba(47,123,255,.5);animation:pulse 4s ease-in-out infinite;position:relative;z-index:2}
+@keyframes pulse{0%,100%{box-shadow:0 0 60px rgba(47,123,255,.35)}50%{box-shadow:0 0 120px rgba(47,123,255,.65)}}
+.hero h1{font-size:clamp(30px,6vw,54px);margin:28px 0 14px;line-height:1.08;position:relative;z-index:2}
+.hero h1 span{color:var(--blue2)}
+.hero p{color:var(--mut);font-size:clamp(15px,2.4vw,19px);max-width:560px;position:relative;z-index:2}
+.hero-cta{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap;justify-content:center;position:relative;z-index:2}
+.scroll-hint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);color:var(--mut);font-size:12px;letter-spacing:2px;text-transform:uppercase;animation:bob 2s infinite}
+@keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,8px)}}
+/* BENEFITS BAR */
+.benefits{border-block:1px solid var(--line);background:var(--bg2)}
+.benefits .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2px}
+.benefit{padding:26px 18px;text-align:center;border-left:1px solid var(--line)}
+.benefit:first-child{border-left:0}
+.benefit b{display:block;font-size:17px;margin-bottom:6px}
+.benefit span{color:var(--mut);font-size:13.5px}
+/* SECTIONS */
+section{padding:84px 0}
+.kicker{color:var(--blue2);font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
+h2{font-size:clamp(26px,4.6vw,40px);margin:10px 0 8px}
+.sub{color:var(--mut);max-width:640px;font-size:16px}
+/* MODEL CAROUSEL */
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px 20px 26px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.mcard{scroll-snap-align:center;flex:0 0 min(340px,84vw);background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .35s,border-color .35s}
+.mcard:hover{transform:translateY(-6px);border-color:var(--blue)}
+.mcard .ph{aspect-ratio:3/2;overflow:hidden}
+.mcard .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.mcard:hover .ph img{transform:scale(1.05)}
+.mcard .bd{padding:20px}
+.mcard h3{font-size:21px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+.chip{font-size:12px;color:var(--blue2);border:1px solid var(--line);border-radius:999px;padding:5px 11px;background:rgba(47,123,255,.08)}
+.mcard .btn{width:100%;justify-content:center;font-size:14px;padding:11px 14px}
+.rail-nav{display:flex;gap:10px;justify-content:center;margin-top:6px}
+.rail-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--blue2);font-size:19px;cursor:pointer;transition:.25s}
+.rail-nav button:hover{background:var(--blue);color:#fff}
+/* LAW BAND */
+.law{background:linear-gradient(120deg,#0a1330,#0d1e4a);border-block:1px solid var(--line)}
+.law .wrap{display:grid;grid-template-columns:1fr;gap:18px;align-items:center}
+@media(min-width:820px){.law .wrap{grid-template-columns:2fr 1fr}}
+.law h2{margin-top:0}
+.law p{color:#c6d4f2;font-size:15px;line-height:1.6}
+.law .stamp{justify-self:center;text-align:center;border:1.5px dashed var(--blue2);border-radius:16px;padding:22px 30px;color:var(--blue2);font-weight:700}
+.law .stamp small{display:block;font-weight:400;color:#c6d4f2;margin-top:6px;font-size:12.5px}
+/* GALLERY */
+.masonry{columns:2;column-gap:14px;margin-top:34px}
+@media(min-width:760px){.masonry{columns:3}}
+.shot{position:relative;margin-bottom:14px;border-radius:16px;overflow:hidden;break-inside:avoid;border:1px solid var(--line)}
+.shot img{width:100%;transition:transform .5s}
+.shot:hover img{transform:scale(1.04)}
+.tag{position:absolute;top:10px;left:10px;background:rgba(5,7,13,.85);border:1px solid var(--blue);color:var(--blue2);font-size:10.5px;font-weight:700;letter-spacing:1.5px;padding:5px 10px;border-radius:999px;text-transform:uppercase}
+/* CLIENTES */
+.clients{background:var(--bg2);border-block:1px solid var(--line)}
+.crow{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:34px}
+.cshot{border-radius:18px;overflow:hidden;border:1px solid var(--line);position:relative}
+.cshot img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5;transition:transform .5s}
+.cshot:hover img{transform:scale(1.05)}
+/* PAY */
+.paycards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:34px}
+.pay{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;text-align:center}
+.pay b{font-size:19px;display:block;margin-bottom:8px}
+.pay span{color:var(--mut);font-size:14px}
+/* LOCAL */
+.local .wrap{display:grid;gap:26px}
+@media(min-width:820px){.local .wrap{grid-template-columns:1fr 1fr;align-items:center}}
+.local-box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px}
+.local-box h3{font-size:22px;margin-bottom:14px}
+.local-box p{color:var(--mut);line-height:1.7;font-size:15px}
+.local-box .btn{margin-top:20px}
+/* FINAL CTA */
+.final{text-align:center;padding:100px 20px;background:radial-gradient(ellipse at 50% 120%,rgba(47,123,255,.28),transparent 60%)}
+.final h2{font-size:clamp(28px,5.4vw,46px)}
+.final p{color:var(--mut);margin:14px auto 30px;max-width:520px}
+/* FOOTER */
+footer{border-top:1px solid var(--line);padding:40px 0 30px;background:var(--bg2)}
+.foot{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.foot small{color:var(--mut)}
+.socials{display:flex;gap:12px}
+.socials a{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:.25s}
+.socials a:hover{background:var(--blue);border-color:var(--blue)}
+.socials svg{width:18px;height:18px;fill:#fff}
+.credit{text-align:center;margin-top:26px;color:var(--mut);font-size:13px}
+.credit a{color:var(--blue2)}
+/* COOKIE */
+.cookie{position:fixed;bottom:16px;left:16px;right:16px;z-index:99;background:#0d1526;border:1px solid var(--blue);border-radius:16px;padding:16px 18px;display:none;gap:14px;align-items:center;flex-wrap:wrap;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+.cookie.show{display:flex}
+.cookie p{font-size:13.5px;color:var(--mut);flex:1;min-width:220px}
+.cookie a{color:var(--blue2)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav-in">
+  <a class="brand" href="#top"><img src="img/logo.webp" alt="Duda Motos Elétrica">Duda Motos Elétrica</a>
+  <a class="btn" href="https://wa.me/5521976170999?text=Oi!%20Vi%20o%20site%20de%20voc%C3%AAs%20e%20quero%20saber%20mais%20sobre%20as%20motos%20el%C3%A9tricas." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7a10.7 10.7 0 0 0 4.1 3.6c.6.2 1 .4 1.4.5.6.2 1.1.1 1.5-.1.5-.2 1.5-.7 1.7-1.4.2-.7.2-1.2.1-1.3 0-.2-.2-.2-.4-.3z"/></svg>WhatsApp</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="orb a"></div><div class="orb b"></div>
+  <img class="hero-logo" src="img/logo.webp" alt="Logo Duda Motos Elétrica">
+  <h1>Sua moto elétrica<br>está no <span>Turiaçu</span></h1>
+  <p>Scooters e motos elétricas para andar no Rio sem gastar com gasolina. Economia todo dia, sem CNH para os modelos autopropelidos.</p>
+  <div class="hero-cta">
+    <a class="btn" href="https://wa.me/5521976170999?text=Oi!%20Quero%20conhecer%20os%20modelos%20dispon%C3%ADveis." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    <a class="btn ghost" href="#modelos">Ver modelos</a>
+  </div>
+  <div class="scroll-hint">Role para ver</div>
+</header>
+
+<div class="benefits"><div class="wrap">
+  <div class="benefit"><b>Sem gasolina</b><span>Recarga em tomada comum, custo de centavos por dia</span></div>
+  <div class="benefit"><b>Até 21x no cartão</b><span>Pix, débito e crédito parcelado</span></div>
+  <div class="benefit"><b>Dispensa CNH*</b><span>Modelos autopropelidos conforme a Resolução CONTRAN 996/2023</span></div>
+</div></div>
+
+<section id="modelos"><div class="wrap">
+  <span class="kicker">Modelos</span>
+  <h2>Escolha a sua</h2>
+  <p class="sub">Valor sob consulta — chama no WhatsApp que a gente passa preço, condições e disponibilidade na hora.</p>
+</div>
+<div class="rail" id="rail">
+  <article class="mcard">
+    <div class="ph"><img src="img/tankg26-studio.webp" alt="Scooter elétrica Tank G26 branca com detalhes em laranja"></div>
+    <div class="bd"><h3>Tank G26</h3>
+      <div class="chips"><span class="chip">Scooter autopropelida</span><span class="chip">LED integral</span><span class="chip">Detalhes em laranja</span><span class="chip">Encosto de garupa</span></div>
+      <a class="btn" href="https://wa.me/5521976170999?text=Oi!%20Tenho%20interesse%20na%20Tank%20G26.%20Pode%20me%20passar%20o%20valor%20e%20as%20condi%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Quero a Tank G26</a>
+    </div>
+  </article>
+  <article class="mcard">
+    <div class="ph"><img src="img/x13-studio.webp" alt="Moto elétrica X13 Plus preta estilo chopper"></div>
+    <div class="bd"><h3>X13 Plus</h3>
+      <div class="chips"><span class="chip">Estilo chopper</span><span class="chip">Pneus fat</span><span class="chip">Farol redondo de LED</span><span class="chip">Guidão alto</span></div>
+      <a class="btn" href="https://wa.me/5521976170999?text=Oi!%20Tenho%20interesse%20na%20X13%20Plus.%20Pode%20me%20passar%20o%20valor%20e%20as%20condi%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Quero a X13 Plus</a>
+    </div>
+  </article>
+  <article class="mcard">
+    <div class="ph"><img src="img/triciclo-studio.webp" alt="Triciclo elétrico vermelho com cestinha"></div>
+    <div class="bd"><h3>Triciclo Elétrico</h3>
+      <div class="chips"><span class="chip">3 rodas estáveis</span><span class="chip">Cestinha dianteira</span><span class="chip">Pedais auxiliares</span><span class="chip">Banco com encosto</span></div>
+      <a class="btn" href="https://wa.me/5521976170999?text=Oi!%20Tenho%20interesse%20no%20triciclo%20el%C3%A9trico.%20Pode%20me%20passar%20o%20valor%20e%20as%20condi%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Quero o triciclo</a>
+    </div>
+  </article>
+</div>
+<div class="rail-nav"><button onclick="document.getElementById('rail').scrollBy({left:-380,behavior:'smooth'})" aria-label="Anterior">&#8249;</button><button onclick="document.getElementById('rail').scrollBy({left:380,behavior:'smooth'})" aria-label="Próximo">&#8250;</button></div>
+<p class="sub" style="text-align:center;margin-top:18px">Procurando a <b>Vitte Plus</b>, a <b>S7</b> ou a <b>H7</b>? Também trabalhamos com elas — <a href="https://wa.me/5521976170999?text=Oi!%20Quero%20saber%20sobre%20a%20Vitte%20Plus%20%2F%20S7%20%2F%20H7." target="_blank" rel="noopener" style="color:var(--blue2)">pergunta no WhatsApp</a>.</p>
+</section>
+
+<section class="law"><div class="wrap">
+  <div>
+    <span class="kicker">Lei a seu favor</span>
+    <h2>Ande legalizado, sem burocracia</h2>
+    <p>As scooters autopropelidas de até 1000W e 32 km/h foram equiparadas às bicicletas elétricas pela <b>Resolução CONTRAN nº 996/2023</b>: não precisam de CNH, emplacamento nem licenciamento. É só carregar, subir e rodar.</p>
+  </div>
+  <div class="stamp">Res. CONTRAN 996/2023<small>autopropelidos = bike elétrica</small></div>
+</div></section>
+
+<section id="loja"><div class="wrap">
+  <span class="kicker">Dentro da loja</span>
+  <h2>Fotos reais, direto do balcão</h2>
+  <p class="sub">Nada de foto de banco de imagem: é a loja de verdade, na Estrada do Otaviano.</p>
+  <div class="masonry">
+    <div class="shot"><span class="tag">Foto real</span><img src="img/real-00.webp" alt="Loja Duda Motos Elétrica" loading="lazy"></div>
+    <div class="shot"><span class="tag">Foto real</span><img src="img/real-09.webp" alt="Scooter na porta da loja" loading="lazy"></div>
+    <div class="shot"><span class="tag">Foto real</span><img src="img/real-08.webp" alt="Scooter branca dentro da loja" loading="lazy"></div>
+    <div class="shot"><span class="tag">Foto real</span><img src="img/real-03.webp" alt="Entrega de chaves na loja" loading="lazy"></div>
+    <div class="shot"><span class="tag">Foto real</span><img src="img/real-11.webp" alt="Chave com cartão NFC da moto" loading="lazy"></div>
+    <div class="shot"><span class="tag">Foto real</span><img src="img/real-06.webp" alt="Fachada da loja" loading="lazy"></div>
+  </div>
+</div></section>
+
+<section class="clients" id="clientes"><div class="wrap">
+  <span class="kicker">Clientes satisfeitos</span>
+  <h2>Quem já saiu de moto nova</h2>
+  <p class="sub">Clientes reais da Duda Motos Elétrica, postados pela própria loja.</p>
+  <div class="crow">
+    <div class="cshot"><img src="img/cliente-02.webp" alt="Cliente com sua moto elétrica preta" loading="lazy"></div>
+    <div class="cshot"><img src="img/cliente-04.webp" alt="Cliente com sua scooter elétrica" loading="lazy"></div>
+    <div class="cshot"><img src="img/cliente-07.webp" alt="Cliente com seu triciclo elétrico vermelho" loading="lazy"></div>
+    <div class="cshot"><img src="img/cliente-01.webp" alt="Entrega de scooter elétrica nova" loading="lazy"></div>
+  </div>
+</div></section>
+
+<section id="pagamento"><div class="wrap">
+  <span class="kicker">Pagamento</span>
+  <h2>Do jeito que cabe no bolso</h2>
+  <div class="paycards">
+    <div class="pay"><b>Pix</b><span>À vista, rápido e sem taxa</span></div>
+    <div class="pay"><b>Cartão de crédito</b><span>Parcela em até 21x</span></div>
+    <div class="pay"><b>Débito</b><span>Pagamento na hora, direto na loja</span></div>
+  </div>
+</div></section>
+
+<section class="local" id="local"><div class="wrap">
+  <div>
+    <span class="kicker">Onde estamos</span>
+    <h2>Vem conhecer de perto</h2>
+    <p class="sub">Passe na loja, veja os modelos pessoalmente e faça um teste. A gente te atende sem compromisso.</p>
+  </div>
+  <div class="local-box">
+    <h3>Duda Motos Elétrica</h3>
+    <p>Estrada do Otaviano, 271 — Loja 6<br>Turiaçu — Rio de Janeiro/RJ<br><br>Atendimento também pelo WhatsApp:<br><b style="color:var(--blue2)">(21) 97617-0999</b></p>
+    <a class="btn" href="https://wa.me/5521976170999?text=Oi!%20Quero%20visitar%20a%20loja.%20Qual%20o%20hor%C3%A1rio%20de%20funcionamento%3F" target="_blank" rel="noopener">Falar com a loja</a>
+  </div>
+</div></section>
+
+<section class="final">
+  <h2>Bora economizar<br>no dia a dia?</h2>
+  <p>Manda um "oi" no WhatsApp e receba os modelos, valores e condições disponíveis agora.</p>
+  <a class="btn" style="font-size:17px;padding:15px 34px" href="https://wa.me/5521976170999?text=Oi!%20Quero%20uma%20moto%20el%C3%A9trica.%20Pode%20me%20ajudar%3F" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</section>
+
+<footer><div class="wrap">
+  <div class="foot">
+    <small>© <span id="y"></span> Duda Motos Elétrica — Turiaçu, Rio de Janeiro</small>
+    <div class="socials">
+      <a href="https://wa.me/5521976170999" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7a10.7 10.7 0 0 0 4.1 3.6c.6.2 1 .4 1.4.5.6.2 1.1.1 1.5-.1.5-.2 1.5-.7 1.7-1.4.2-.7.2-1.2.1-1.3 0-.2-.2-.2-.4-.3z"/></svg></a>
+      <a href="https://instagram.com/duda_motos__eletricas_" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.6a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 8.6a3.4 3.4 0 1 1 0-6.8 3.4 3.4 0 0 1 0 6.8zm5.4-8.8a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/></svg></a>
+    </div>
+    <a href="privacidade.html" style="color:var(--mut);font-size:13px">Política de privacidade</a>
+  </div>
+  <p class="credit">Demo feita pela <a href="https://wa.me/5521991989103" target="_blank" rel="noopener">Próxima IA</a></p>
+</div></footer>
+
+<div class="cookie" id="cookie">
+  <p>Usamos cookies só para lembrar sua preferência nesta visita. Nada de rastreamento. Veja a <a href="privacidade.html">política de privacidade</a>.</p>
+  <button class="btn" onclick="localStorage.setItem('duda_cookie','ok');document.getElementById('cookie').classList.remove('show')">Entendi</button>
+</div>
+<script>
+if(!localStorage.getItem('duda_cookie'))document.getElementById('cookie').classList.add('show');
+document.getElementById('y').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
